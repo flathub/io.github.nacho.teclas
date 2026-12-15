@@ -21,7 +21,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/nacho/teclas.git
-        commit: e063335daa7d821bbd66d6241d6de954064603b8
+        commit: ef1e577ee2c041fea5df7fb5b50643fc6508e2b6
       # cargo-sources.json needs to be placed before the
       # copying, otherwise the config will just be empty
       - cargo-sources.json
